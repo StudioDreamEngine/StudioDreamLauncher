@@ -5,6 +5,7 @@ function love.conf(t)
     t.window.icon       = "Assets/icon.png"
     t.window.borderless = true
     t.window.resizable  = false
+    t.window.usedpiscale = false
 
     t.identity = "StudioDreamLauncher"
 end

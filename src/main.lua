@@ -89,7 +89,7 @@ function love.draw()
 
     love.graphics.setColor(1, 1, 1, 1)
 
-    love.graphics.draw(Content.bar, 0, 400)
+    love.graphics.draw(Content.bar, 0, 460)
 
     love.graphics.setFont(Content.roboto)
     love.graphics.printf(Text, 0, h-66, w, "center")
