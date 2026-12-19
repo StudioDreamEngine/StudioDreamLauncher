@@ -139,6 +139,7 @@ function Stages.ExecuteExe()
     end
 
     Platform.ExecuteAndReplace(SavePath.."StudioDream/StudioDream.exe")
+    ShortcutMaker.Create(SavePath.."StudioDream/StudioDream.exe", "StudioDream")
 end
 
 function Stages.Halt(_)

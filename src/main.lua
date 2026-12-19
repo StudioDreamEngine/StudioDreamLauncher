@@ -22,7 +22,7 @@ Platform    = require('Packages.Platform')
 HTTPS       = require('https')
 JSON        = require('Packages.json')
 ZIP         = require("Packages.ExtractZip")
---ShortcutMaker = require("Packages.ShortcutMaker")
+ShortcutMaker = require("Packages.ShortcutMaker")
 
 Util = require("Util")
 
@@ -42,7 +42,7 @@ function love.load()
     Content.thumbtime = nil
 
     Content.icon    = love.image.newImageData("Assets/icon.png")
-    Content.roboto  = love.graphics.newFont("Assets/Fonts/Roboto/Roboto-Bold.ttf", 50)
+    Content.roboto  = love.graphics.newFont("Assets/Fonts/Roboto/Roboto-Bold.ttf", 48)
     Content.bar     = love.graphics.newImage("Assets/bar.png")
 
     love.window.setIcon(Content.icon)
@@ -92,5 +92,5 @@ function love.draw()
     love.graphics.draw(Content.bar, 0, 400)
 
     love.graphics.setFont(Content.roboto)
-    love.graphics.printf(Text, 0, h-80, 880, "center")
+    love.graphics.printf(Text, 0, h-66, w, "center")
 end
